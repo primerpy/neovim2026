@@ -1,5 +1,7 @@
 return {
     'nvim-treesitter/nvim-treesitter',
+    branch = 'main', -- the config below uses the main-branch API; master is archived
+    lazy = false, -- main does not support lazy-loading
     build = ':TSUpdate',
     config = function()
       -- Ensure parser install dir is in runtimepath (lazy.nvim may strip it)
